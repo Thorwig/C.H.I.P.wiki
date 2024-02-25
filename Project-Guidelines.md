@@ -37,11 +37,11 @@
 * update -> update code (versions, library compatibility)
 
 
-### Scope - {scope}
+**Scope - {scope}**
 Where the change was (i.e. the file, the component, the package).
 
 
-### Subject - {subject}
+**Subject - {subject}**
 Summary of the changes made.
 
 * Must be present tense
